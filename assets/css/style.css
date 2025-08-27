@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wdth,wght@0,75..100,100..900;1,75..100,100..900&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+nav {
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-between;
+    align-items: center;
+    align-content: center;
+    background-color: #FFFFFF;
+    padding: 8px;
+}
+nav div {
+    display: inline-flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.pesquisa {
+    gap: 0;
+}
+
+.pesquisa div input {
+    box-sizing: border-box;
+    height: 40px;
+    width: 348px;
+    border: 1px solid #CCCCCC;
+}
+.search {
+    box-sizing: border-box;
+    justify-content: center;
+    height: 40px;
+    width: 57px;
+    background-color: #F8F8F8;
+    border: 1px solid #CCCCCC;
+}
+
+main {
+    display: flex;
+    flex-flow: column nowrap;
+    background-color: #eee;
+    padding: 32px 64px;
+}
+.principal {
+    display: flex;
+    flex-flow: column wrap;
+    width: 952px;
+}
+.sidebar {
+    width: 160px;
+}
+.titulo {
+    font: 600 20px 'Roboto', sans-serif;
+    padding: 8px 0;
+}
+.infos {
+    display: flex;
+    flex-flow: row nowrap;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 0;
+}
+.infos div {
+    display: flex;
+    flex-flow: row nowrap;
+    gap: 0 8px;
+    align-items: center;
+}
+.channel div {
+    display: flex;
+    flex-flow: column;
+    align-items: flex-start;
+}
+.channel-name {
+    font: 600 14px 'Roboto', sans-serif;
+}
+.inscritos {
+    font: 400 14px 'Roboto', sans-serif;
+    color: #515151;
+}
+button {
+    width: 159px;
+    height: 40px;
+    border-radius: 2px;
+    background-color: #CC0000;
+    color: white;
+    font: 600 14px 'Roboto', sans-serif;
+    border: none;
+}
+
+.views {
+    font: 600 14px 'Roboto', sans-serif;
+    padding: 8px 0;
+}
+.descricao-texto {
+    font: 400 14px 'Roboto', sans-serif;
+    color: #515151;
+}
